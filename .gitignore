@@ -1,7 +1,7 @@
 # Maven wrapper files
-backend/.mvn/
-backend/mvnw
-backend/mvnw.cmd
+#backend/.mvn/
+#backend/mvnw
+#backend/mvnw.cmd
 
 # Node modules and build files
 frontend/node_modules/
